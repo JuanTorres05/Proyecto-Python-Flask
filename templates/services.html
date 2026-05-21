@@ -1,0 +1,139 @@
+{% extends 'layout.html' %}
+
+{% block title %}Servicios - AgencyX{% endblock %}
+
+{% block content %}
+<!-- Cabecera de Servicios -->
+<section class="py-5 bg-dark text-white text-center" style="background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;" id="services-header">
+    <div class="container py-5">
+        <h1 class="fw-bold display-4 mb-3">Nuestros Servicios</h1>
+        <p class="lead text-white-50 max-w-md mx-auto">Explora la gama de soluciones digitales de alto rendimiento que construimos para optimizar tus operaciones.</p>
+    </div>
+</section>
+
+<!-- Cuadrícula de Servicios -->
+<section class="py-5 bg-white" id="services-grid">
+    <div class="container py-4">
+        <div class="row g-4">
+            <!-- Servicio 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 p-4 border-0 card-hover-effect" id="service-card-1">
+                    <div class="card-body p-0">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-3">Desarrollo Web</h3>
+                        <p class="text-muted small mb-0">Aplicaciones web a medida desarrolladas en Python/Flask, Node.js o React. Enfoque en adaptabilidad, seguridad y escala.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Servicio 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 p-4 border-0 card-hover-effect" id="service-card-2">
+                    <div class="card-body p-0">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-3">Diseño UX/UI</h3>
+                        <p class="text-muted small mb-0">Prototipado interactivo de alta fidelidad, sistemas visuales de estilos completos y mapas de comportamiento del usuario.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Servicio 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 p-4 border-0 card-hover-effect" id="service-card-3">
+                    <div class="card-body p-0">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-3">E-Commerce</h3>
+                        <p class="text-muted small mb-0">Integración de pasarelas de pago con Stripe, desarrollo de carritos de compras, paneles de control y facturación electrónica.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Servicio 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 p-4 border-0 card-hover-effect" id="service-card-4">
+                    <div class="card-body p-0">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-3">Estrategia Digital</h3>
+                        <p class="text-muted small mb-0">Auditoría y optimización SEO técnica, configuración de analíticas del sitio y optimización del rendimiento en motores de búsqueda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Planes de Precios -->
+<section class="py-5 bg-light" id="services-pricing">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3">Planes de Precios Flexibles</h2>
+            <p class="text-muted">Sin cargos ocultos. Selecciona el plan adecuado para tus objetivos comerciales.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+            <!-- Plan 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100 p-4 text-center" id="price-card-basic">
+                    <div class="card-body p-0 d-flex flex-column h-100">
+                        <h4 class="h5 fw-bold text-muted mb-2">Emprendedor</h4>
+                        <div class="my-4">
+                            <span class="display-5 fw-bold">$99</span><span class="text-muted"> / mes</span>
+                        </div>
+                        <p class="text-muted small mb-4">Ideal para páginas de aterrizaje simples, portafolios básicos y proyectos de prueba de concepto.</p>
+                        <ul class="list-unstyled mb-5 text-start small border-top pt-4">
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> 1 Página Web Responsiva</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Sistema de Estilos de Bootstrap</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Formulario de Contacto Básico</li>
+                            <li class="mb-3 text-muted"><i class="fa-solid fa-circle-xmark me-2"></i> Rutas Dinámicas de Usuario</li>
+                        </ul>
+                        <a href="{{ url_for('contact') }}" class="btn btn-outline-primary w-100 mt-auto py-2">Comenzar Ahora</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Plan 2 (Recomendado) -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-primary border-2 shadow-lg h-100 p-4 text-center position-relative" id="price-card-professional">
+                    <span class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-primary px-3 py-2 text-uppercase">Recomendado</span>
+                    <div class="card-body p-0 d-flex flex-column h-100">
+                        <h4 class="h5 fw-bold text-primary mb-2">Profesional</h4>
+                        <div class="my-4">
+                            <span class="display-5 fw-bold">$249</span><span class="text-muted"> / mes</span>
+                        </div>
+                        <p class="text-muted small mb-4">La mejor opción para empresas en crecimiento que requieren interactividad, integraciones API y estilos propios.</p>
+                        <ul class="list-unstyled mb-5 text-start small border-top pt-4">
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Hasta 5 Plantillas y Vistas</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Hojas de Estilo CSS Personalizadas</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Navbar y Footer Completos</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Sistema de Rutas de Usuario</li>
+                        </ul>
+                        <a href="{{ url_for('contact') }}" class="btn btn-primary w-100 mt-auto py-2">Comenzar Ahora</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Plan 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100 p-4 text-center" id="price-card-enterprise">
+                    <div class="card-body p-0 d-flex flex-column h-100">
+                        <h4 class="h5 fw-bold text-muted mb-2">Corporativo</h4>
+                        <div class="my-4">
+                            <span class="display-5 fw-bold">A Medida</span>
+                        </div>
+                        <p class="text-muted small mb-4">Diseñado para ecosistemas web empresariales a gran escala, comercios virtuales masivos e infraestructura cloud dedicada.</p>
+                        <ul class="list-unstyled mb-5 text-start small border-top pt-4">
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Páginas y Rutas Web Ilimitadas</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Arquitectura y Servidor Dedicado</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Soporte de Prioridad SLA 24/7</li>
+                            <li class="mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i> Acceso Total al Repositorio de Código</li>
+                        </ul>
+                        <a href="{{ url_for('contact') }}" class="btn btn-outline-dark w-100 mt-auto py-2">Contactar Ventas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

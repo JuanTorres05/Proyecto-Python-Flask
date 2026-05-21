@@ -1,0 +1,133 @@
+{% extends 'layout.html' %}
+
+{% block title %}Nosotros - AgencyX{% endblock %}
+
+{% block content %}
+<!-- Banner de Cabecera -->
+<section class="py-5 bg-dark text-white text-center" style="background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;" id="about-header">
+    <div class="container py-5">
+        <h1 class="fw-bold display-4 mb-3">Sobre Nuestra Agencia</h1>
+        <p class="lead text-white-50 max-w-md mx-auto">Descubre la pasión, los valores y los expertos detrás de nuestras soluciones digitales.</p>
+    </div>
+</section>
+
+<!-- Sección Misión y Visión -->
+<section class="py-5 bg-white" id="about-mission-vision">
+    <div class="container py-4">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-4">Impulsando el Crecimiento con Tecnología Moderna</h2>
+                <p class="text-muted">Fundada en 2020, AgencyX nació del deseo de cerrar la brecha entre la arquitectura de software compleja y las interfaces de usuario hermosas y centradas en el usuario.</p>
+                <p class="text-muted">Trabajamos en estrecha colaboración con nuestros clientes para transformar ideas en software de producción robusto. Nuestro equipo se enorgullece de su transparencia, velocidad y principios de código limpio.</p>
+                <div class="row g-4 mt-2">
+                    <div class="col-6">
+                        <div class="border-start border-primary border-4 ps-3">
+                            <h4 class="fw-bold mb-0">150+</h4>
+                            <p class="text-muted small mb-0">Proyectos Exitosos</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="border-start border-success border-4 ps-3">
+                            <h4 class="fw-bold mb-0">99%</h4>
+                            <p class="text-muted small mb-0">Tasa de Satisfacción</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="card p-4 border-0 shadow-sm bg-light" id="mission-card">
+                            <div class="d-flex align-items-start">
+                                <span class="bg-primary text-white p-3 rounded-3 me-3">
+                                    <i class="fa-solid fa-bullseye fa-lg"></i>
+                                </span>
+                                <div>
+                                    <h3 class="h5 fw-bold mb-2">Nuestra Misión</h3>
+                                    <p class="text-muted mb-0 small">Empoderar a las empresas para escalar de manera segura construyendo aplicaciones web intuitivas, rápidas y de alto rendimiento adaptadas a sus necesidades de mercado.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="card p-4 border-0 shadow-sm bg-light" id="vision-card">
+                            <div class="d-flex align-items-start">
+                                <span class="bg-success text-white p-3 rounded-3 me-3">
+                                    <i class="fa-solid fa-eye fa-lg"></i>
+                                </span>
+                                <div>
+                                    <h3 class="h5 fw-bold mb-2">Nuestra Visión</h3>
+                                    <p class="text-muted mb-0 small">Convertirnos en el socio de ingeniería y diseño de referencia mundial para startups y empresas consolidadas que buscan la excelencia tecnológica y visual.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección Equipo -->
+<section class="py-5 bg-light" id="about-team">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3">Conoce a los Expertos</h2>
+            <p class="text-muted">Un grupo apasionado comprometido en hacer la tecnología accesible y elegante.</p>
+        </div>
+        <div class="row g-4">
+            <!-- Miembro 1 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm text-center h-100 card-hover-effect" id="team-member-1">
+                    <div class="position-relative overflow-hidden" style="height: 280px;">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop" class="card-img-top h-100 w-100" alt="Sarah Johnson" style="object-fit: cover; object-position: top;">
+                    </div>
+                    <div class="card-body p-4">
+                        <h4 class="h5 fw-bold mb-1">Sarah Johnson</h4>
+                        <p class="text-primary small mb-3">CEO & Cofundadora</p>
+                        <p class="text-muted small mb-3">Sarah aporta más de 10 años de experiencia en consultoría tecnológica y ha liderado el desarrollo de múltiples productos multimillonarios.</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="#" class="text-muted" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#" class="text-muted" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Miembro 2 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm text-center h-100 card-hover-effect" id="team-member-2">
+                    <div class="position-relative overflow-hidden" style="height: 280px;">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop" class="card-img-top h-100 w-100" alt="Marcus Chen" style="object-fit: cover; object-position: top;">
+                    </div>
+                    <div class="card-body p-4">
+                        <h4 class="h5 fw-bold mb-1">Marcus Chen</h4>
+                        <p class="text-primary small mb-3">Director de Tecnología (CTO)</p>
+                        <p class="text-muted small mb-3">Marcus supervisa la infraestructura técnica. Le apasionan los lenguajes modernos como Rust y Python, y el desarrollo en la nube.</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="#" class="text-muted" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#" class="text-muted" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Miembro 3 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm text-center h-100 card-hover-effect" id="team-member-3">
+                    <div class="position-relative overflow-hidden" style="height: 280px;">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1961&auto=format&fit=crop" class="card-img-top h-100 w-100" alt="Elena Rodriguez" style="object-fit: cover; object-position: top;">
+                    </div>
+                    <div class="card-body p-4">
+                        <h4 class="h5 fw-bold mb-1">Elena Rodriguez</h4>
+                        <p class="text-primary small mb-3">Directora de Diseño UX/UI</p>
+                        <p class="text-muted small mb-3">Elena es la mente creativa que vela por que todas las soluciones sean intuitivas, funcionales y estéticamente insuperables.</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="#" class="text-muted" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#" class="text-muted" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

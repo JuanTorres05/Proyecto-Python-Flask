@@ -1,0 +1,104 @@
+{% extends 'layout.html' %}
+
+{% block title %}Perfil de Usuario: {{ username }} - AgencyX{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-light" style="min-height: calc(100vh - 180px);" id="user-profile-section">
+    <div class="container py-5">
+        
+        <div class="text-center mb-4">
+            <a href="{{ url_for('home') }}" class="btn btn-outline-secondary btn-sm px-3" id="profile-back-btn">
+                <i class="fa-solid fa-arrow-left me-2"></i>Volver al Inicio
+            </a>
+        </div>
+
+        <div class="card profile-card" id="user-profile-card">
+            <!-- Fondo de Cabecera -->
+            <div class="profile-header"></div>
+            
+            <!-- Contenedor del Avatar -->
+            <div class="profile-avatar-container">
+                {% if username.lower() == 'alex' %}
+                    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=2000&auto=format&fit=crop" class="profile-avatar" alt="Foto de perfil de Alex" id="avatar-img">
+                {% elif username.lower() == 'sofia' %}
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=2000&auto=format&fit=crop" class="profile-avatar" alt="Foto de perfil de Sofia" id="avatar-img">
+                {% elif username.lower() == 'carlos' %}
+                    <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=2000&auto=format&fit=crop" class="profile-avatar" alt="Foto de perfil de Carlos" id="avatar-img">
+                {% else %}
+                    <!-- Avatar por defecto con iniciales -->
+                    <div class="profile-avatar d-flex align-items-center justify-content-center bg-secondary text-white fw-bold fs-2" id="avatar-fallback" style="width:100%; height:100%;">
+                        {{ username[0].upper() if username else 'U' }}
+                    </div>
+                {% endif %}
+            </div>
+
+            <!-- Cuerpo de la Tarjeta de Información -->
+            <div class="card-body text-center px-4 pb-5 pt-3">
+                <h2 class="h4 fw-bold mb-1" id="profile-username">{{ username }}</h2>
+                
+                {% if username.lower() == 'alex' %}
+                    <span class="profile-badge">Desarrollador Senior</span>
+                    <p class="text-muted small mt-3 px-3">Alex es un desarrollador Full-Stack especializado en diseño de bases de datos y optimización de servidores Flask. En su tiempo libre contribuye activamente a librerías de código abierto.</p>
+                {% elif username.lower() == 'sofia' %}
+                    <span class="profile-badge">Diseñadora Líder UX/UI</span>
+                    <p class="text-muted small mt-3 px-3">Sofía lidera nuestros talleres de metodologías ágiles de diseño. Está comprometida con la creación de interfaces visuales interactivas y usabilidad simplificada.</p>
+                {% elif username.lower() == 'carlos' %}
+                    <span class="profile-badge">Director de Producto</span>
+                    <p class="text-muted small mt-3 px-3">Carlos conecta las expectativas de los clientes con los sprints del equipo de desarrollo. Se asegura de que cada interfaz responda a los objetivos del negocio.</p>
+                {% else %}
+                    <span class="profile-badge">Cliente Activo</span>
+                    <p class="text-muted small mt-3 px-3">¡Bienvenido a tu panel de control, {{ username }}! Tienes acceso habilitado para revisar el avance de proyectos. Construyamos algo moderno juntos.</p>
+                {% endif %}
+
+                <!-- Cuadrícula de Estadísticas -->
+                <div class="row g-2 mt-4">
+                    <div class="col-4">
+                        <div class="profile-stat-box" id="stat-projects">
+                            <h5 class="fw-bold text-dark mb-0">
+                                {% if username.lower() == 'alex' %}24
+                                {% elif username.lower() == 'sofia' %}38
+                                {% elif username.lower() == 'carlos' %}17
+                                {% else %}2
+                                {% endif %}
+                            </h5>
+                            <span class="text-muted small" style="font-size: 0.75rem;">Proyectos</span>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="profile-stat-box" id="stat-years">
+                            <h5 class="fw-bold text-dark mb-0">
+                                {% if username.lower() == 'alex' %}4
+                                {% elif username.lower() == 'sofia' %}5
+                                {% elif username.lower() == 'carlos' %}3
+                                {% else %}1
+                                {% endif %}
+                            </h5>
+                            <span class="text-muted small" style="font-size: 0.75rem;">Años Exp</span>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="profile-stat-box" id="stat-commits">
+                            <h5 class="fw-bold text-dark mb-0">
+                                {% if username.lower() == 'alex' %}1.2k
+                                {% elif username.lower() == 'sofia' %}950
+                                {% elif username.lower() == 'carlos' %}430
+                                {% else %}50
+                                {% endif %}
+                            </h5>
+                            <span class="text-muted small" style="font-size: 0.75rem;">Aportes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón de Acción -->
+                <div class="mt-4">
+                    <a href="mailto:{{ username.lower() }}@agencyx.com" class="btn btn-primary px-4 py-2" id="profile-contact-btn" style="background: var(--primary-gradient); border: none;">
+                        <i class="fa-solid fa-envelope me-2"></i>Contactar a {{ username }}
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+{% endblock %}
